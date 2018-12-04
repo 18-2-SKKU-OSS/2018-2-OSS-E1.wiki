@@ -1,14 +1,29 @@
 # Members
-* 고유안(UniqueEye, 2017312425) - salyuan@naver.com
-  - 총괄 및 위키 관리
-* 이승원(sam98528, 2016314972) - sam98528@naver.com
-  - 코드 수정 (힌트)
-* 나경호(DormunDoorlock, 2017310022) - skrudgh2001@gmail.com
-  - 코드 수정 (텍스트 to 이미지)
-* 신현지(guswl98, 2017312668) - hjee0901@gmail.com
-  - 게임 UI 디자인
-* 한상미(hansmee, 2017311337) - ludia1234@gmail.com
-  - 코드 수정 (번역)
+* **고유안**
+  - Student ID: 2017312425
+  - Github ID: UniqueEye
+  - Email: salyuan@naver.com
+  - Role: 총괄 및 위키 관리
+* **이승원**
+  - Student ID: 2016314972
+  - Github ID: sam98528
+  - Email: sam98528@naver.com
+  - Role: 코드 수정 및 기능 추가(힌트)
+* **나경호**
+  - Student ID: 2017310022
+  - Github ID: DormunDoorlock
+  - Email: skrudgh2001@gmail.com
+  - Role: 코드 수정 및 기능 추가(텍스트 to 이미지)
+* **신현지**
+  - Student ID: 2017312668
+  - Github ID: guswl98
+  - Email: hjee0901@gmail.com
+  - Role: 게임 UI 디자인
+* **한상미**
+  - Student ID: 2017311337
+  - Github ID: hansmee
+  - Email: ludia1234@gmail.com
+  - Role: 코드 수정 및 번역
 
 # Activities
 ## 11월 13일
