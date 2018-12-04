@@ -10,6 +10,7 @@
 * 한상미(hansmee, 2017311337) - ludia1234@gmail.com
   - 코드 수정 (번역)
 
+#Activities
 ## 11월 13일
 * MySQL 설치 도중 오류 발생
 
