@@ -1,3 +1,6 @@
+# Static Page
+[http://54.180.101.97/wordpress/](http://54.180.101.97/wordpress/)
+
 # Members
 * **고유안**
   - Student ID: 2017312425
